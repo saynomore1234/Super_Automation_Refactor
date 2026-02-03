@@ -1,0 +1,6 @@
+{
+  "owner": "your-github-org",
+  "repo": "your-repo-name",
+  "workflowId": "your-workflow-id",
+  "description": "GitHub repository configuration for downloading HTML size check artifacts"
+}

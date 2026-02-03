@@ -1,0 +1,35 @@
+{
+  "name": "website-automation-tests",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:production": "TEST_ENV=production playwright test",
+    "test:staging": "TEST_ENV=staging playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "test:compare": "npm run test:production && npm run test:staging"
+  },
+  "keywords": [
+    "playwright",
+    "e2e",
+    "testing",
+    "automation",
+    "website-testing",
+    "qa"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "description": "A comprehensive Playwright-based testing framework for comparing production and staging environments of websites",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "adm-zip": "^0.5.10",
+    "tar": "^6.2.0"
+  },
+  "dependencies": {
+    "uuid": "^13.0.0"
+  }
+}
